@@ -1,0 +1,20 @@
+{
+  "name": "xrootd",
+  "package": "xrootd",
+  "version": "1.0.0",
+  "title": "مكتبة xrootd — مكتبة XRootD للغة APL للغة APL",
+  "description": "مكتبة XRootD للغة APL. كلمات عربية للغة APL تلف حزمة XRootD.",
+  "entry": "xrootd_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "xrootd"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "xrootd"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-xrootd"
+}
